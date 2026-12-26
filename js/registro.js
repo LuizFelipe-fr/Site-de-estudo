@@ -2,8 +2,8 @@
 // Só envia dados de quem aceitou participar na página inicial.
 (() => {
     const local = ["localhost", "127.0.0.1"].includes(location.hostname);
-    const API = local ? "http://localhost:8787" : ""; // preencher com o endereço publicado
-    const FORMULARIO = ""; // link do formulário de opinião
+    const API = local ? "http://localhost:8787" : "https://site-de-estudo-registro.luizfelipels3012-b80.workers.dev";
+    const FORMULARIO = "https://docs.google.com/forms/d/e/1FAIpQLSfq1Wf1dv0R8A8Jg5wq9hBD_blFAQ8eXiYubR3cDWLmwnnHIw/viewform";
     const CHAVE = "participante";
 
     if (!API) return;
