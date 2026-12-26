@@ -1325,3 +1325,38 @@ footer a {
         transform: none;
     }
 }
+
+/* Convite para participar do teste */
+.prova-item__links { display: flex; gap: 8px; flex-shrink: 0; }
+
+.participar {
+    max-width: 720px;
+    margin: 32px auto 48px;
+    padding: 24px;
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+}
+.participar[hidden] { display: none; }
+.participar h2 { font-family: var(--fonte-titulo); font-size: 1.35rem; margin-bottom: 8px; }
+.participar p { color: var(--texto-suave); line-height: 1.55; }
+.participar form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 16px; }
+.participar label { flex: 1 1 200px; font-weight: 600; color: var(--texto); }
+.participar input {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 14px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--texto);
+    background: var(--superficie-alt);
+    border: 1px solid var(--texto-suave);
+    border-radius: var(--raio-sm);
+}
+.participar input:focus-visible { outline: 3px solid var(--primaria); outline-offset: 2px; }
+.participar__acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+@media (max-width: 520px) {
+    .prova-item { flex-direction: column; align-items: flex-start; gap: 12px; }
+}

@@ -142,8 +142,8 @@ function criarQuiz(config) {
         const acertou = selecionada === questao.correta;
         el.feedback.innerHTML = acertou
             ? `<p class="feedback__status ok">✅ Resposta correta!</p>`
-            : `<p class="feedback__status nao">❌ Resposta incorreta.</p>
-               <p class="feedback__explicacao">💡 ${questao.explicacao}</p>`;
+            : `<p class="feedback__status nao">❌ Resposta incorreta.</p>`;
+        el.feedback.innerHTML += `<p class="feedback__explicacao">💡 ${questao.explicacao}</p>`;
     }
 
     el.proximo.addEventListener("click", () => {
@@ -161,11 +161,22 @@ function criarQuiz(config) {
     function finalizar(tempoEsgotado) {
         clearInterval(temporizador);
 
+        // Tempo esgotado: a questão aberta e as seguintes entram na revisão.
+        if (tempoEsgotado) {
+            for (let i = indice; i < questoes.length; i++) {
+                respostas.push({ questao: questoes[i], selecionada: i === indice ? selecionada : null });
+            }
+        }
+
         const acertos = respostas.filter(r => r.selecionada === r.questao.correta).length;
         const total = questoes.length;
 
         if (opcoes.salvar) {
             registrarResultado(acertos, total);
+        }
+
+        if (typeof window.registrarUso === "function") {
+            window.registrarUso("terminou", { acertos, total });
         }
 
         el.quiz.classList.add("oculto");

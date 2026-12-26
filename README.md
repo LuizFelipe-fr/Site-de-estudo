@@ -10,7 +10,7 @@ Projeto acadêmico desenvolvido na **UNINTER**, com foco em prática de desenvol
 - **Simulado Rápido** — dez questões variadas em cinco minutos para o treino do dia a dia.
 - **Modo Insano** — todas as questões em sequência, com pouco tempo por questão e sem voltar atrás.
 - **Modo Estudo** — treino por matéria, sem tempo, com correção imediata e explicação de cada resposta.
-- **Provas Anteriores** — download de provas reais de ETEC e ENEM.
+- **Provas Anteriores** — provas e gabaritos da ETEC e do ENEM, com links para os sites oficiais.
 - **Evolução** — número de simulados, acertos, erros, aproveitamento geral e melhor resultado, salvos no navegador.
 - **Tema claro e escuro**, com preferência lembrada entre as visitas.
 
@@ -19,6 +19,7 @@ Projeto acadêmico desenvolvido na **UNINTER**, com foco em prática de desenvol
 - HTML5
 - CSS3 (design system com variáveis e tema escuro)
 - JavaScript (Vanilla JS)
+- TypeScript, Hono e Cloudflare D1 (só no serviço de registro)
 
 ## Como executar
 
@@ -44,8 +45,9 @@ Site-de-estudo
 │   ├── quiz.js              Motor de quiz compartilhado
 │   ├── progresso.js         Armazenamento da evolução
 │   ├── evolucao.js          Painel de evolução da home
+│   ├── registro.js          Convite e envio do registro de uso
 │   └── tema.js              Alternância de tema claro/escuro
-└── provas                  Arquivos PDF das provas
+└── registro                Serviço que registra o uso no teste com a comunidade
 ```
 
 ## Como adicionar questões

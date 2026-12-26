@@ -1,0 +1,8 @@
+{
+  "name": "site-de-estudo-registro",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "wrangler dev --port 8787", "typecheck": "tsc --noEmit" },
+  "dependencies": { "hono": "^4.13.26", "zod": "^4.0.0" },
+  "devDependencies": { "@cloudflare/workers-types": "^4.20250101.0", "typescript": "^5.9.0", "wrangler": "^4.30.0" }
+}
