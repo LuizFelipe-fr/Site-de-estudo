@@ -10,7 +10,7 @@ Projeto acadêmico desenvolvido na **UNINTER**, com foco em prática de desenvol
 - **Simulado Rápido** — dez questões variadas em cinco minutos para o treino do dia a dia.
 - **Modo Insano** — todas as questões em sequência, com pouco tempo por questão e sem voltar atrás.
 - **Modo Estudo** — treino por matéria, sem tempo, com correção imediata e explicação de cada resposta.
-- **Provas Anteriores** — provas e gabaritos da ETEC e do ENEM, com links para os sites oficiais.
+- **Provas Anteriores** — provas e gabaritos da ETEC, da FATEC e do ENEM, com links para os sites oficiais.
 - **Evolução** — número de simulados, acertos, erros, aproveitamento geral e melhor resultado, salvos no navegador.
 - **Tema claro e escuro**, com preferência lembrada entre as visitas.
 

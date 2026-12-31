@@ -579,6 +579,293 @@ const BANCO_QUESTOES = [
         opcoes: ["França e Inglaterra", "Alemanha e Itália", "China e Japão", "Estados Unidos e União Soviética"],
         correta: 3,
         explicacao: "Depois da Segunda Guerra, Estados Unidos e União Soviética disputaram influência mundial."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Se f(x) = 3x - 5, qual é o valor de f(4)?",
+        opcoes: ["2", "7", "12", "17"],
+        correta: 1,
+        explicacao: "f(4) = 3 × 4 - 5 = 12 - 5 = 7."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Qual é o volume de uma caixa de 5 cm de comprimento, 4 cm de largura e 3 cm de altura?",
+        opcoes: ["12 cm³", "47 cm³", "60 cm³", "94 cm³"],
+        correta: 2,
+        explicacao: "Volume = comprimento × largura × altura = 5 × 4 × 3 = 60 cm³."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Um capital de R$ 1.000,00 é aplicado a juros simples de 2% ao mês. Quanto rende em 6 meses?",
+        opcoes: ["R$ 120,00", "R$ 126,16", "R$ 200,00", "R$ 1.120,00"],
+        correta: 0,
+        explicacao: "Juros simples = 1000 × 0,02 × 6 = 120 reais."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Dividindo R$ 600,00 entre duas pessoas na razão 2 para 3, quanto recebe quem fica com a maior parte?",
+        opcoes: ["R$ 240,00", "R$ 300,00", "R$ 400,00", "R$ 360,00"],
+        correta: 3,
+        explicacao: "São 2 + 3 = 5 partes de R$ 120,00. A maior parte é 3 × 120 = 360 reais."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Qual é a mediana do conjunto 3, 9, 4, 7, 12?",
+        opcoes: ["4", "7", "9", "12"],
+        correta: 1,
+        explicacao: "Em ordem: 3, 4, 7, 9, 12. O valor do meio é 7."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Com 3 camisetas e 4 calças, quantos conjuntos diferentes de uma camiseta e uma calça podem ser formados?",
+        opcoes: ["7", "10", "12", "24"],
+        correta: 2,
+        explicacao: "Para cada uma das 3 camisetas há 4 calças: 3 × 4 = 12."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Quatro pedreiros fazem um muro em 6 dias. No mesmo ritmo, em quantos dias 8 pedreiros fazem um muro igual?",
+        opcoes: ["3", "4", "8", "12"],
+        correta: 0,
+        explicacao: "As grandezas são inversamente proporcionais: com o dobro de pedreiros, o tempo cai pela metade, 3 dias."
+    },
+    {
+        materia: "matematica",
+        pergunta: "Qual é o resultado de 2⁵ ÷ 2³?",
+        opcoes: ["2", "8", "16", "4"],
+        correta: 3,
+        explicacao: "Na divisão de potências de mesma base, os expoentes são subtraídos: 2² = 4."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Em 'Comprei maçãs, peras e uvas', a vírgula serve para:",
+        opcoes: ["isolar o vocativo", "separar itens de uma enumeração", "marcar uma explicação", "separar o sujeito do verbo"],
+        correta: 1,
+        explicacao: "A vírgula separa os elementos de uma lista."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Em 'Pedro, feche a porta', o termo 'Pedro' é:",
+        opcoes: ["sujeito", "objeto direto", "aposto", "vocativo"],
+        correta: 3,
+        explicacao: "O vocativo é o chamamento de quem fala ao interlocutor e vem isolado por vírgula."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Qual palavra é formada por prefixação?",
+        opcoes: ["infeliz", "felizmente", "pedreiro", "guarda-chuva"],
+        correta: 0,
+        explicacao: "'Infeliz' recebe o prefixo 'in-'. 'Felizmente' e 'pedreiro' têm sufixo, e 'guarda-chuva' é composta."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Complete: 'Ele se saiu ___ na prova, mas não é um ___ aluno.'",
+        opcoes: ["mau, mal", "mal, mal", "mal, mau", "mau, mau"],
+        correta: 2,
+        explicacao: "'Mal' é o contrário de 'bem'. 'Mau' é o contrário de 'bom'."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Em 'Se chover, ficaremos em casa', a palavra 'se' indica:",
+        opcoes: ["causa", "condição", "tempo", "comparação"],
+        correta: 1,
+        explicacao: "A conjunção 'se' introduz a condição para que a outra ação aconteça."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Qual figura de linguagem aparece em 'Seus olhos são duas estrelas'?",
+        opcoes: ["Metáfora", "Ironia", "Onomatopeia", "Pleonasmo"],
+        correta: 0,
+        explicacao: "Há uma comparação implícita, sem o uso de 'como'. Isso é uma metáfora."
+    },
+    {
+        materia: "portugues",
+        pergunta: "'Os Sertões', que narra a Guerra de Canudos, foi escrito por:",
+        opcoes: ["José de Alencar", "Graciliano Ramos", "Euclides da Cunha", "Lima Barreto"],
+        correta: 2,
+        explicacao: "Euclides da Cunha publicou 'Os Sertões' em 1902."
+    },
+    {
+        materia: "portugues",
+        pergunta: "A Semana de Arte Moderna, marco do Modernismo no Brasil, ocorreu em:",
+        opcoes: ["1889", "1900", "1945", "1922"],
+        correta: 3,
+        explicacao: "O evento aconteceu em fevereiro de 1922, no Theatro Municipal de São Paulo."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Na voz passiva, 'O aluno resolveu a questão' fica:",
+        opcoes: ["O aluno tinha resolvido a questão", "A questão foi resolvida pelo aluno", "A questão resolveu o aluno", "O aluno resolverá a questão"],
+        correta: 1,
+        explicacao: "O objeto direto 'a questão' vira sujeito, e o verbo passa para 'foi resolvida'."
+    },
+    {
+        materia: "portugues",
+        pergunta: "Em 'Estudou muito, porém não passou', a conjunção 'porém' indica:",
+        opcoes: ["oposição", "adição", "conclusão", "explicação"],
+        correta: 0,
+        explicacao: "'Porém' é adversativa: liga ideias que se opõem."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Qual é a fórmula química do gás carbônico?",
+        opcoes: ["CO", "O₂", "CO₂", "CH₄"],
+        correta: 2,
+        explicacao: "O gás carbônico tem um átomo de carbono e dois de oxigênio: CO₂."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Quantos prótons tem um átomo de número atômico 11?",
+        opcoes: ["11", "12", "22", "23"],
+        correta: 0,
+        explicacao: "O número atômico é a quantidade de prótons no núcleo."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "A passagem do estado líquido para o gasoso é chamada de:",
+        opcoes: ["fusão", "condensação", "solidificação", "vaporização"],
+        correta: 3,
+        explicacao: "Vaporização é a mudança de líquido para gás, por evaporação ou ebulição."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Um aparelho de 1.000 W ligado por 2 horas consome:",
+        opcoes: ["0,5 kWh", "2 kWh", "20 kWh", "2.000 kWh"],
+        correta: 1,
+        explicacao: "1.000 W = 1 kW. Energia = 1 kW × 2 h = 2 kWh."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Um resistor de 10 Ω é ligado a uma tensão de 20 V. Qual é a corrente?",
+        opcoes: ["0,5 A", "10 A", "2 A", "200 A"],
+        correta: 2,
+        explicacao: "Pela lei de Ohm, i = U ÷ R = 20 ÷ 10 = 2 A."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Em qual órgão ocorre a maior parte da absorção dos nutrientes?",
+        opcoes: ["Intestino delgado", "Estômago", "Esôfago", "Intestino grosso"],
+        correta: 0,
+        explicacao: "As vilosidades do intestino delgado aumentam a área de absorção dos nutrientes."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "As bactérias são organismos:",
+        opcoes: ["eucariontes e pluricelulares", "eucariontes e unicelulares", "procariontes e pluricelulares", "procariontes e unicelulares"],
+        correta: 3,
+        explicacao: "Bactérias têm uma única célula, sem núcleo delimitado por membrana."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Do cruzamento Aa × Aa, qual é a probabilidade de nascer um descendente aa?",
+        opcoes: ["0%", "25%", "50%", "75%"],
+        correta: 1,
+        explicacao: "Os resultados possíveis são AA, Aa, Aa e aa. Um em quatro é aa: 25%."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Qual camada da atmosfera concentra o ozônio que filtra raios ultravioleta?",
+        opcoes: ["Troposfera", "Mesosfera", "Estratosfera", "Exosfera"],
+        correta: 2,
+        explicacao: "A camada de ozônio fica na estratosfera."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Qual método separa a areia da água?",
+        opcoes: ["Filtração", "Destilação fracionada", "Separação magnética", "Cristalização"],
+        correta: 0,
+        explicacao: "O filtro retém a areia, que é sólida e não se dissolve, e deixa a água passar."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "A teoria da evolução por seleção natural é associada a:",
+        opcoes: ["Gregor Mendel", "Louis Pasteur", "Isaac Newton", "Charles Darwin"],
+        correta: 3,
+        explicacao: "Darwin publicou 'A Origem das Espécies' em 1859."
+    },
+    {
+        materia: "ciencias",
+        pergunta: "Por que se diz que as vacinas previnem doenças?",
+        opcoes: ["Porque matam bactérias já instaladas", "Porque estimulam o corpo a produzir defesas", "Porque substituem os antibióticos", "Porque aumentam a glicose no sangue"],
+        correta: 1,
+        explicacao: "A vacina apresenta o agente, ou parte dele, ao sistema imunológico, que cria anticorpos e memória."
+    },
+    {
+        materia: "geral",
+        pergunta: "Qual região brasileira tem o maior número de estados?",
+        opcoes: ["Norte", "Sudeste", "Sul", "Nordeste"],
+        correta: 3,
+        explicacao: "O Nordeste tem nove estados. O Norte tem sete."
+    },
+    {
+        materia: "geral",
+        pergunta: "Em que ano os portugueses chegaram ao Brasil com a frota de Pedro Álvares Cabral?",
+        opcoes: ["1492", "1500", "1530", "1549"],
+        correta: 1,
+        explicacao: "A frota de Cabral chegou em 22 de abril de 1500."
+    },
+    {
+        materia: "geral",
+        pergunta: "A principal atividade econômica do Brasil colonial no Nordeste, nos séculos XVI e XVII, foi:",
+        opcoes: ["a produção de açúcar", "o cultivo do café", "a extração de borracha", "a indústria têxtil"],
+        correta: 0,
+        explicacao: "Os engenhos de cana-de-açúcar foram a base da economia colonial nesse período."
+    },
+    {
+        materia: "geral",
+        pergunta: "A Inconfidência Mineira, em 1789, teve como uma de suas causas:",
+        opcoes: ["a abolição da escravidão", "a chegada da família real", "a cobrança de impostos sobre o ouro", "a Guerra do Paraguai"],
+        correta: 2,
+        explicacao: "A ameaça da derrama, cobrança forçada dos impostos atrasados sobre o ouro, alimentou a revolta."
+    },
+    {
+        materia: "geral",
+        pergunta: "Em que período o Brasil viveu sob ditadura militar?",
+        opcoes: ["1930 a 1945", "1946 a 1960", "1955 a 1974", "1964 a 1985"],
+        correta: 3,
+        explicacao: "O regime começou com o golpe de 1964 e terminou em 1985."
+    },
+    {
+        materia: "geral",
+        pergunta: "Qual fato é considerado o estopim da Primeira Guerra Mundial?",
+        opcoes: ["O assassinato do arquiduque Francisco Ferdinando", "A invasão da Polônia", "A queda da Bastilha", "O ataque a Pearl Harbor"],
+        correta: 0,
+        explicacao: "O herdeiro do trono austro-húngaro foi morto em Sarajevo, em junho de 1914."
+    },
+    {
+        materia: "geral",
+        pergunta: "O clima predominante na Amazônia é:",
+        opcoes: ["semiárido", "equatorial", "subtropical", "temperado"],
+        correta: 1,
+        explicacao: "O clima equatorial é quente e úmido, com chuvas em quase todo o ano."
+    },
+    {
+        materia: "geral",
+        pergunta: "A Caatinga é típica de qual tipo de clima?",
+        opcoes: ["Polar", "Equatorial", "Semiárido", "Mediterrâneo"],
+        correta: 2,
+        explicacao: "A vegetação da Caatinga é adaptada à pouca chuva do semiárido nordestino."
+    },
+    {
+        materia: "geral",
+        pergunta: "Quais países fundaram o Mercosul com o Brasil, em 1991?",
+        opcoes: ["Chile, Peru e Bolívia", "Argentina, Paraguai e Uruguai", "Argentina, Chile e Colômbia", "México, Paraguai e Uruguai"],
+        correta: 1,
+        explicacao: "O Tratado de Assunção foi assinado por Argentina, Brasil, Paraguai e Uruguai."
+    },
+    {
+        materia: "geral",
+        pergunta: "Qual oceano banha o litoral brasileiro?",
+        opcoes: ["Pacífico", "Índico", "Ártico", "Atlântico"],
+        correta: 3,
+        explicacao: "Todo o litoral do Brasil é banhado pelo Oceano Atlântico."
+    },
+    {
+        materia: "geral",
+        pergunta: "No Brasil, o voto é obrigatório para pessoas alfabetizadas com idade:",
+        opcoes: ["entre 18 e 70 anos", "entre 16 e 60 anos", "acima de 16 anos", "acima de 21 anos"],
+        correta: 0,
+        explicacao: "Pela Constituição, o voto é facultativo para quem tem 16 e 17 anos, mais de 70 ou não é alfabetizado."
     }
 ];
 
